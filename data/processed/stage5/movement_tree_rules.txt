@@ -1,0 +1,64 @@
+|--- active_days <= 4.50
+|   |--- mean_wait_minutes <= 14.03
+|   |   |--- observation_hours <= 49.01
+|   |   |   |--- lat_range <= 0.00
+|   |   |   |   |--- stationary_event_count <= 0.50
+|   |   |   |   |   |--- class: Cargo
+|   |   |   |   |--- stationary_event_count >  0.50
+|   |   |   |   |   |--- class: Dredging / underwater ops
+|   |   |   |--- lat_range >  0.00
+|   |   |   |   |--- ping_count <= 162.00
+|   |   |   |   |   |--- class: Tanker
+|   |   |   |   |--- ping_count >  162.00
+|   |   |   |   |   |--- class: Cargo
+|   |   |--- observation_hours >  49.01
+|   |   |   |--- path_distance_km <= 58.28
+|   |   |   |   |--- mean_abs_heading_change <= 6.86
+|   |   |   |   |   |--- class: Cargo
+|   |   |   |   |--- mean_abs_heading_change >  6.86
+|   |   |   |   |   |--- class: Other ship
+|   |   |   |--- path_distance_km >  58.28
+|   |   |   |   |--- observation_hours <= 99.75
+|   |   |   |   |   |--- class: Cargo
+|   |   |   |   |--- observation_hours >  99.75
+|   |   |   |   |   |--- class: Tanker
+|   |--- mean_wait_minutes >  14.03
+|   |   |--- departure_count <= 0.50
+|   |   |   |--- class: Dredging / underwater ops
+|   |   |--- departure_count >  0.50
+|   |   |   |--- class: Tug
+|--- active_days >  4.50
+|   |--- path_distance_km <= 90.69
+|   |   |--- waiting_event_count <= 37.00
+|   |   |   |--- total_wait_minutes <= 36.06
+|   |   |   |   |--- path_distance_km <= 15.38
+|   |   |   |   |   |--- class: Dredging / underwater ops
+|   |   |   |   |--- path_distance_km >  15.38
+|   |   |   |   |   |--- class: Passenger
+|   |   |   |--- total_wait_minutes >  36.06
+|   |   |   |   |--- std_sog <= 3.39
+|   |   |   |   |   |--- class: Dredging / underwater ops
+|   |   |   |   |--- std_sog >  3.39
+|   |   |   |   |   |--- class: Tanker
+|   |   |--- waiting_event_count >  37.00
+|   |   |   |--- p90_abs_cog_change <= 8.10
+|   |   |   |   |--- class: Dredging / underwater ops
+|   |   |   |--- p90_abs_cog_change >  8.10
+|   |   |   |   |--- stationary_event_count <= 54.00
+|   |   |   |   |   |--- class: Tug
+|   |   |   |   |--- stationary_event_count >  54.00
+|   |   |   |   |   |--- class: Tug
+|   |--- path_distance_km >  90.69
+|   |   |--- lat_range <= 0.04
+|   |   |   |--- moored_status_share <= 0.10
+|   |   |   |   |--- class: Passenger
+|   |   |   |--- moored_status_share >  0.10
+|   |   |   |   |--- class: Passenger
+|   |   |--- lat_range >  0.04
+|   |   |   |--- total_berth_minutes <= 240.65
+|   |   |   |   |--- observation_hours <= 320.81
+|   |   |   |   |   |--- class: Cargo
+|   |   |   |   |--- observation_hours >  320.81
+|   |   |   |   |   |--- class: Other ship
+|   |   |   |--- total_berth_minutes >  240.65
+|   |   |   |   |--- class: Passenger

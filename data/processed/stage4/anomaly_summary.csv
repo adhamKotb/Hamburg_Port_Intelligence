@@ -1,0 +1,13 @@
+anomaly_type,method,severity,count
+ETA_ACTUAL_ARRIVAL_MISMATCH,deterministic threshold,high,8
+ETA_ACTUAL_ARRIVAL_MISMATCH,deterministic threshold,low,7
+ETA_ACTUAL_ARRIVAL_MISMATCH,deterministic threshold,medium,14
+LONG_ANCHORAGE_WAIT_BY_TYPE,IQR outlier,high,126
+LONG_ANCHORAGE_WAIT_BY_TYPE,IQR outlier,low,174
+LONG_ANCHORAGE_WAIT_BY_TYPE,IQR outlier,medium,110
+LONG_BERTH_DWELL_BY_TYPE,IQR outlier,high,99
+LONG_BERTH_DWELL_BY_TYPE,IQR outlier,low,231
+LONG_BERTH_DWELL_BY_TYPE,IQR outlier,medium,149
+OPEN_WATER_LOW_SPEED_WITH_TRANSIT_STATUS,deterministic rule,high,5
+OPEN_WATER_LOW_SPEED_WITH_TRANSIT_STATUS,deterministic rule,low,110
+OPEN_WATER_LOW_SPEED_WITH_TRANSIT_STATUS,deterministic rule,medium,29

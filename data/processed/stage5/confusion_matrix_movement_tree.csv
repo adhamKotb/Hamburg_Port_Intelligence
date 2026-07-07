@@ -1,0 +1,7 @@
+actual,predicted_Cargo,predicted_Dredging / underwater ops,predicted_Other ship,predicted_Passenger,predicted_Tanker,predicted_Tug
+Cargo,26,13,1,4,33,0
+Dredging / underwater ops,1,3,1,1,1,1
+Other ship,4,12,2,10,4,1
+Passenger,3,10,0,21,2,0
+Tanker,3,2,2,6,15,0
+Tug,2,6,0,7,0,3

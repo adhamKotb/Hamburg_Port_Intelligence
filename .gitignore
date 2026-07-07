@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.agents/
+.codex/
+
+# Local/generated caches and run logs.
+data/processed/.matplotlib-cache/
+data/processed/pipeline_runs/
+
+# Public repo should keep aggregate/anonymized outputs, not vessel-identifying
+# processed tables. These can be regenerated locally with run_pipeline.py.
+data/processed/stage2_events.csv
+data/processed/stage2_vessel_summary.csv
+data/processed/stage5/vessel_behavior_features.csv
+data/processed/stage5/model_training_features.csv
+
+# Raw AIS captures can become large quickly. Keep the directory, not the data.
+data/raw/*.jsonl
+!data/raw/.gitkeep

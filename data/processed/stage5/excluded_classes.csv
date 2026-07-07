@@ -1,0 +1,16 @@
+reported_vessel_type,vessel_count,reason
+Diving ops,1,fewer than min_class_count=25
+Fishing,5,fewer than min_class_count=25
+High-speed craft,3,fewer than min_class_count=25
+Pilot vessel,9,fewer than min_class_count=25
+Pleasure craft,11,fewer than min_class_count=25
+Port tender,9,fewer than min_class_count=25
+Sailing,7,fewer than min_class_count=25
+Special craft,23,fewer than min_class_count=25
+Towing,3,fewer than min_class_count=25
+Type 1,1,fewer than min_class_count=25
+Type 10,1,fewer than min_class_count=25
+Type 101,1,fewer than min_class_count=25
+Type 38,2,fewer than min_class_count=25
+Type 39,1,fewer than min_class_count=25
+Wing in ground,23,fewer than min_class_count=25

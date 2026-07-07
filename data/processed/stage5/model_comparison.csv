@@ -1,0 +1,4 @@
+model_name,feature_set,accuracy,balanced_accuracy
+decision_tree_movement_only,movement_only,0.35,0.3432
+random_forest_movement_only,movement_only,0.475,0.3876
+decision_tree_movement_plus_draught,movement_plus_draught,0.425,0.4509

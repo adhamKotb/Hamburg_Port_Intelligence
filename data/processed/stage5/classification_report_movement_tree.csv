@@ -1,0 +1,7 @@
+reported_vessel_type,precision,recall,f1_score,support
+Cargo,0.6667,0.3377,0.4483,77
+Dredging / underwater ops,0.0652,0.375,0.1111,8
+Other ship,0.3333,0.0606,0.1026,33
+Passenger,0.4286,0.5833,0.4941,36
+Tanker,0.2727,0.5357,0.3614,28
+Tug,0.6,0.1667,0.2609,18
