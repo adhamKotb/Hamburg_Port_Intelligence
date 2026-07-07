@@ -1,8 +1,20 @@
 # Hamburg Port Logistics Intelligence
 
-Stage 1 builds a raw AIS collection pipeline for the Port of Hamburg and the
-Elbe approach using AISstream.io. It does not reconstruct arrivals, anchorage,
-berth time, departures, anomalies, or vessel-type models yet.
+An end-to-end logistics intelligence pipeline built on real, public AIS
+vessel-tracking data from the Port of Hamburg and the Elbe approach.
+
+Turns 352,922 raw vessel-position pings into reconstructed port events,
+exploratory traffic insights, explainable anomaly flags, and a supervised
+ML model that predicts reported vessel type from movement behavior alone.
+
+**Dataset window:** 2026-06-20 to 2026-07-04
+**Raw captures:** 13 JSONL files collected via AISstream.io
+**Reconstructed events:** 14,341
+**Usable labeled vessels (ML):** 899
+
+> All analysis uses publicly broadcast AIS maritime safety data.
+> This is aggregate operational pattern analysis for portfolio demonstration.
+> No named vessel tracking or surveillance framing is used.
 
 ## What Raw AIS Contains
 
